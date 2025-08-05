@@ -13,48 +13,81 @@
 
 <body>
     <header>
-        <nav>
-            <img src="imagenes/IMG_3557.jpg" />
+        <!-- Navegacion Bootstrap -->
+        <div class="container-fluid bg-white py-2">
+            <div class="row align-items-center">
 
+                <!-- Logo -->
+                <div class="col-4 col-md-3">
+                    <img src="imagenes/logo.jpg" alt="logo" class="img-fluid">
+                </div>
 
-            <div class="navigation">
-                <a href="index.html">Inicio</a>
-                <a href="sesiones.html">Sesiones</a>
-                <a href="contacto.html">Contacto</a>
+                <!-- Navegacion -->
+                <div class="col-8 col-md-9">
+                    <nav class="a d-flex justify-content-end">
+                        <a href="index.html" class="nav-link px-3">Inicio</a>
+                        <a href="sesiones.html" class="nav-link px-3">Sesiones</a>
+                        <a href="contacto.html" class="nav-link px-3">Contacto</a>
+                    </nav>
+                </div>
             </div>
-
-        </nav>
+        </div>
     </header>
+
+    <hr>
 
 
     <main>
-        <h1 class="titulo">Bienvenidos a Coni Saenz Fotografía</h1>
+        <h1 class="titulo">Bienvenidos</h1>
+
         <aside>
             <img src="imagenes/banner.jpg" />
         </aside>
 
         <div class="parrafo">
-            <p> Pasión por la fotografía de estilo clásico y natural, con un toque delicado.
-                &#x1F342;</p>
+            <h2> &#x1F342;Pasión por la fotografía de estilo clásico y natural, con un toque delicado.
+                &#x1F342; </h2>
+            <p>Nuestro objetivo: crear recuerdos genuinos y duraderos, inmortalizar los instantes mas bellos
+                de la vida.</p>
         </div>
 
         <hr>
 
-        <h3>Trabajos destacados</h3>
+        <h2 class="titulo2">Algunos trabajos destacados</h2>
+
+        <!-- Contenido con flex -->
+
         <div class="flex">
             <section class="flex-item">
                 <img src="imagenes/embarazo.jpg" alt="Embarazo" />
-                <button class="btn-embarazo">Embarazo</button>
+                <a href="sesiones.html" class="btn-vermas letraboton">Ver más</a>
             </section>
 
             <section class="flex-item">
                 <img src="imagenes/infantil.jpg" alt="Infantil" />
-                <button class="btn-infantil">Infantil</button>
+                <a href="sesiones.html" class="btn-vermas letraboton">Ver más</a>
             </section>
 
             <section class="flex-item">
                 <img src="imagenes/familia.jpg" alt="Familia" />
-                <button class="btn-familia">Familia</button>
+                <a href="sesiones.html" class="btn-vermas letraboton">Ver más</a>
+            </section>
+
+
+            <section class="flex-item">
+                <img src="imagenes/img2.jpg" alt="img2" />
+                <a href="sesiones.html" class="btn-vermas letraboton">Ver más</a>
+            </section>
+
+
+            <section class="flex-item">
+                <img src="imagenes/img4.jpg" alt="img4" />
+                <a href="sesiones.html" class="btn-vermas letraboton">Ver más</a>
+            </section>
+
+            <section class="flex-item">
+                <img src="imagenes/img5.jpg" alt="img5" />
+                <a href="sesiones.html" class="btn-vermas letraboton">Ver más</a>
             </section>
 
         </div>
@@ -62,6 +95,9 @@
 
 
     <footer>
+
+        <!-- Footer con Bootstrap -->
+
         <div class="footer container-fluid mt-5">
             <div class="row-2">
                 <div class="col text-center">
@@ -77,6 +113,10 @@
         </div>
         </div>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+
 
 </body>
 
