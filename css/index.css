@@ -3,40 +3,36 @@
     /**separacion del borde hacia afuera**/
     padding: 0%;
     /**separacion del borde hacia adentro**/
-
 }
+
 
 body {
     background-color: rgb(255, 255, 255);
-
 }
 
-nav {
-    background-color: rgb(255, 255, 255);
-    text-align: center;
+aside {
 
+    margin: 0 auto 12px;
+    /* display: none; */
+}
+
+aside img {
+    width: 100%;
+}
+
+section {
+    width: 97%;
+    background-color: rgb(244, 232, 214);
+    border: 1px solid rgba(85, 44, 6, 0.877);
+    border-radius: 8px;
+    margin: 20px;
 }
 
 
-nav img {
-    width: 27%;
-    margin: 12px;
-
-}
-
-nav div {
-    padding: 20px;
-    text-align: center;
-}
-
-
-nav a {
+.a {
     color: rgb(153, 123, 90);
-    text-decoration: none;
-    text-transform: uppercase;
-    margin: auto 2%;
-
 }
+
 
 .titulo {
     text-align: center;
@@ -45,74 +41,31 @@ nav a {
     font-size: 20px;
 }
 
+
 .parrafo {
     text-align: center;
     margin: 3%;
     color: rgb(153, 123, 90);
     font-size: 18px;
-
+    padding-bottom: 50px;
+    padding-top: 50px;
 }
-h3 {
+
+
+.titulo2 {
     text-align: center;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    
-
+    padding-bottom: 30px;
+    padding-top: 30px;
+    text-decoration: underline;
+    font-size: 20px;
+    color: rgb(153, 123, 90);
 }
 
-aside {
-
-    margin: 0 auto 12px;
-    /* display: none; */
-
-}
-
-aside img {
-    width: 100%;
-
-}
-
-section {
-    /* width: 80%; */
-    /* margin: auto; */
-    /* margin: 6px; */
-    /* height: 200px; */
-    width: 97%;
-    background-color: rgb(244, 232, 214);
-    border: 1px solid rgba(85, 44, 6, 0.877);
-    border-radius: 8px;
-    margin: 12px;
-
-}
-
-/* section:nth-of-type(1),
-section:nth-of-type(2) {
-    /* width: 46%; */
-    /* display: inline-block; */
-/* } */ 
-
-
-
-/** Media queries **/
-
-@media screen and (min-width: 768px) {
-    /* aside { */
-    /* display: block; */
-    /* } */
-
-    /* section:nth-of-type(1), */
-    /* section:nth-of-type(2) { */
-    /* width: revert; */
-    /* display: block; */
-    /* } */
-}
 
 .flex {
-
-    /* margin-top: 20px; */
     display: flex;
-    justify-content: space-between;
-    /* flex-wrap: wrap; */
-
+    justify-content: center;
+    flex-wrap: wrap;
 }
 
 
@@ -122,6 +75,7 @@ section:nth-of-type(2) {
     align-items: center;
     justify-content: center;
     position: relative;
+    border: none;
 }
 
 .flex-item img {
@@ -132,100 +86,41 @@ section:nth-of-type(2) {
 
 .flex-item:hover {
     box-shadow: rgb(113, 78, 16) 3px 3px 6px 3px;
-
 }
 
+.btn-vermas {
+    padding: 3%;
+    font-size: 15px;
+    background-color: rgb(160, 139, 102);
+    color: rgb(255, 255, 255);
+    opacity: 0.8;
+    display: block;
+    width: 30%;
+    position: absolute;
+    border-radius: 15px;
+    margin-bottom: -80%;
+    border: none;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+.btn-vermas:hover {
+    background-color: rgb(122, 75, 37);
+    color: rgb(255, 255, 255);
+}
+
+
 .footer {
-    background-color: rgb(165, 112, 42);
+    background-color: rgb(82, 51, 11);
     color: white;
 }
 
 .footer-item a {
     color: white;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
-
-.btn-embarazo {
-    padding: 6%;
-    font-size: 30px;
-    /* background-color: white; */
-    opacity: 0.4;
-    display: block;
-    width: 94%;
-    position: absolute;
-    left: 50%;
-    transform: translate(-50%);
-    border-radius: 15px;
-    
-
-}
-
-.btn-infantil {
-    padding: 6%;
-    font-size: 30px;
-    /* background-color: white; */
-    opacity: 0.4;
-    display: block;
-    width: 94%;
-    position: absolute;
-    left: 50%;
-    transform: translate(-50%);
-    border-radius: 15px;
-
-}
-
-.btn-familia {
-    padding: 6%;
-    font-size: 30px;
-    /* background-color: white; */
-    opacity: 0.4;
-    display: block;
-    width: 94%;
-    position: absolute;
-    left: 50%;
-    transform: translate(-50%);
-    border-radius: 15px;
-
-}
-
-.btn-embarazo:hover {
-    background-color: rgb(61, 56, 58);
-    color: white
-}
-.btn-infantil:hover {
-    background-color: rgb(61, 56, 58);
-    color: white
-}
-
-.btn-familia:hover {
-    background-color: rgb(61, 56, 58);
-    color: white
-}
-
-
-.navigation {
-    background-color: rgb(245, 233, 221)
-}
-
-.navigation a {
-    border: 1px solid;
-    padding: 1% 1%;
-    border-radius: 3px;
-
-}
-
-.navigation a:hover {
-    background-color: white;
-    color: rgb(112, 88, 55);
-    text-decoration: underline;
-    
-
-}
-
-
-
-
+/** Media queries **/
 /**Mobile**/
 
 @media screen and (max-width: 425px) {
