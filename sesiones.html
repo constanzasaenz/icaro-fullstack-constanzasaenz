@@ -11,75 +11,175 @@
 </head>
 
 <body>
+
   <header>
     <div class="container-fluid bg-white py-2">
       <div class="row align-items-center">
 
-
+        <!-- Navegacion con Bootstrap -->
         <div class="col-4 col-md-3">
-          <img src="imagenes/IMG_3557.jpg" alt="logo" class="img-fluid">
+          <img src="imagenes/logo.jpg" alt="logo" class="img-fluid">
         </div>
 
 
         <div class="col-8 col-md-9 d-flex justify-content-end">
-          <a href="index.html" class="nav-link px-3">Inicio</a>
-          <a href="sesiones.html" class="nav-link px-3">Sesiones</a>
-          <a href="contacto.html" class="nav-link px-3">Contacto</a>
+          <nav class="a d-flex justify-content-end">
+            <a href="index.html" class="nav-link px-3">Inicio</a>
+            <a href="sesiones.html" class="nav-link px-3">Sesiones</a>
+            <a href="contacto.html" class="nav-link px-3">Contacto</a>
+          </nav>
         </div>
-
       </div>
     </div>
   </header>
+
   <hr>
 
   <main>
-    <h1>Sesiones</h1>
 
-
-
-
-
-
-
-
-    <div class="container">
+    <!-- Contenido con Bootstrap -->
+    <div class="container p-3">
       <div class="row">
-        <div class="col-6">
-          <p>Que incluyen estas sesiones:</p>
-          <ul>
-            <li>Cambio de vestuario</li>
-            <li>Edición de 30 fotografías</li>
-            <li>Impresión de 10 fotografías a elección</li>
-          </ul>
+
+        <h2 class="subtitulo">Sesiones</h2>
+
+        <!-- Embarazo -->
+        <div class="col-sm-12 col-lg-6">
+          <div class="embarazo">
+
+            <div class="imagen-contenedor">
+              <img src="imagenes/embarazo.jpg" class="img-fluid border rounded" alt="embarazo" />
+              <p>
+                <button class="boton-sobre-imagen" type="button" data-bs-toggle="collapse" data-bs-target="#Info1"
+                  aria-expanded="false" aria-controls="Info1">
+                  Embarazo|Más info
+                </button>
+              </p>
+              <div style="min-height: 120px;" class="d-flex">
+                <div class="collapse collapse-horizontal w-100" id="Info1">
+                  <div class="card card-body text-center">
+                    Estas sesiones se realizan entre las semanas 27 y 36 de gestación. Ademas, incluye a papa,
+                    hermanitos y/o mascota (maximo 4 personas + 1 mascota).
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <div class="col-6">
-          <p>Recordá tener en cuenta a la hora de reservar:</p>
-          <ol>
-            <li>Elegí el tipo de sesión</li>
-            <li>Consultá disponibilidad</li>
-            <li>Reservá con seña</li>
-            <li>Confirmá fecha y hora</li>
-          </ol>
+        <!-- Recien Nacido -->
+        <div class="col-sm-12 col-lg-6">
+          <div class="nacido">
+            <div class="imagen-contenedor">
+              <img src="imagenes/nacido.jpg" class="img-fluid border rounded" alt="recien nacido" />
+
+              <button class="boton-sobre-imagen" type="button" data-bs-toggle="collapse" data-bs-target="#Info2"
+                aria-expanded="false" aria-controls="Info2">
+                Recien Nacido|Más info
+              </button>
+              </p>
+              <div style="min-height: 120px;" class="d-flex">
+                <div class="collapse collapse-horizontal w-100" id="Info2">
+                  <div class="card card-body text-center">
+                    Estas sesiones se realizan dentro de los primeros 20 dias de vida del bebé. En lo posible, debe
+                    asistir comido y bañado (para mayor relajacion del bebe).
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Infantil -->
+        <div class="col-sm-12 col-lg-6">
+          <div class="infantil">
+            <div class="imagen-contenedor">
+              <img src="imagenes/infantil.jpg" class="img-fluid border rounded" alt="infantil" />
+
+              <button class="boton-sobre-imagen" type="button" data-bs-toggle="collapse" data-bs-target="#Info3"
+                aria-expanded="false" aria-controls="Info3">
+                Infantil|Más info
+              </button>
+              </p>
+              <div style="min-height: 120px;" class="d-flex">
+                <div class="collapse collapse-horizontal w-100" id="Info3">
+                  <div class="card card-body text-center">
+                    Estas sesiones se realizan entre los 12 meses y 6 años. Tener en cuenta: tambien comprende la
+                    tematica de cumpleaños.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Familia -->
+        <div class="col-sm-12 col-lg-6">
+          <div class="familia">
+            <div class="imagen-contenedor">
+              <img src="imagenes/familia.jpg" class="img-fluid border rounded" alt="familia" />
+
+              <button class="boton-sobre-imagen" type="button" data-bs-toggle="collapse" data-bs-target="#Info4"
+                aria-expanded="false" aria-controls="Info4">
+                Familia|Más info
+              </button>
+              </p>
+              <div style="min-height: 120px;" class="d-flex">
+                <div class="collapse collapse-horizontal w-100" id="Info4">
+                  <div class="card card-body text-center">
+                    Estas sesiones se pueden realizar con hasta 6 personas (papas, hermanos, tios, abuelos, etc) + 2
+                    mascotas.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
-<hr>
 
-    <h3>Congelando momentos para toda la vida...</h3>
-    <p>¡Te esperamos!</p>
+
+
+    <hr>
+
+
+
+
+    <div class="container p-4">
+      <div class="row">
+        <div class="col-6">
+          <div class="a">
+            <p>¿Que incluyen estas sesiones?:</p>
+            <ul>
+              <li>Cambio de vestuario</li>
+              <li>Edición de 30 fotografías</li>
+              <li>Impresión de 10 fotografías a elección</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-6">
+          <div class="a">
+            <p>A tener en cuenta a la hora de reservar:</p>
+            <ol>
+              <li>Elegí el tipo de sesión</li>
+              <li>Consultá disponibilidad</li>
+              <li>Reservá con seña</li>
+              <li>Confirmá fecha y hora</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
   </main>
 
 
 
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
-    crossorigin="anonymous"></script>
 
 
-
-
+  <!-- Footer con Bootstrap -->
   <footer>
     <div class="footer container-fluid mt-5">
       <div class="row-2">
@@ -95,6 +195,11 @@
       </div>
     </div>
   </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+
 </body>
 
 </html>
