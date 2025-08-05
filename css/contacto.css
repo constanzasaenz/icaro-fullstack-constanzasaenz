@@ -1,15 +1,25 @@
 * {
     margin: 0%;
     padding: 0%;
-
 }
+
+
+.a {
+    color: rgb(153, 123, 90);
+}
+
 
 .footer {
-    background-color: rgb(165, 112, 42);
+    background-color: rgb(82, 51, 11);
     color: white;
 }
+
 
 .footer-item a {
     color: white;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+.contenedor {
+    color: rgb(153, 123, 90);
 }
