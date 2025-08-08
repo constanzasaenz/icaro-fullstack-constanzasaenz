@@ -21,6 +21,11 @@
     width: 100%;
 }
 
+.collapse-horizontal {
+    color: rgb(153, 123, 90);
+
+}
+
 
 .boton-sobre-imagen {
     position: absolute;
